@@ -1,0 +1,5 @@
+
+google-adk
+web3
+requests
+python-dotenv
